@@ -7,7 +7,7 @@ title: Home
     <div class="hero-content">
         <h2>Ten Years of GDPR – Engineering the Future</h2>
         <p>Bridging the gap between research, policy, and industry.</p>
-        <a href="{{ '/registration.html' | relative_url }}" class="btn btn-large">Registration</a>
+        <!---<a href="{{ '/registration.html' | relative_url }}" class="btn btn-large">Registration</a>-->
     </div>
     <div class="hero-copyright">
         <small>Copyright: Universität Salzburg | Luigi Caputo</small>
@@ -18,6 +18,14 @@ title: Home
     <main>
         <section>
             <h2>Annual Privacy Forum</h2>
+        </section>
+         <section>
+            <div style="background: #fff; padding: 16px 18px; border: 1px solid #eee; border-left: 4px solid var(--intense-cherry); border-radius: 6px;">
+                <strong style="color: var(--intense-cherry);">Save the Date:</strong>
+                APF 2027 will take place in Tilburg, the Netherlands, on September 23-24, 2027.
+            </div>
+        </section>
+        <section>
             <p>The value of personal data in the online world has significantly increased over the last years as
                 electronic products, services and processes have permeated every fold of everyday life. Limitations in
                 the transparency, the functionality and interconnectivity of online and communication services increases
@@ -55,7 +63,7 @@ title: Home
             -->
         </section>
 
-        <section>
+         <section>
             <h3>Speakers</h3>
             <div class="speakers-grid">
                 {% assign featured_speakers = site.data.speakers | where_exp: "person", "person.featured" %}
