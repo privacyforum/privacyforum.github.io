@@ -9,6 +9,16 @@ baseurl: ""
 markdown: kramdown
 highlighter: rouge
 
+defaults:
+  - scope:
+      path: ""
+    values:
+      year: "2027"
+  - scope:
+      path: "previous/2026"
+    values:
+      year: "2026"
+
 # Plugins must be explicitly listed here to work on GitHub
 plugins:
   - jekyll-feed
