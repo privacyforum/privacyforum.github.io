@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Speakers
+year: 2027
 ---
 
 <div class="container">
@@ -26,5 +27,5 @@ title: Speakers
             {% endfor %}
         </div>
     </main>
-    {% include sidebar.html %}
+    {% include {{ page.year }}/sidebar.html %}
 </div>

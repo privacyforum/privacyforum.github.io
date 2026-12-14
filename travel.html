@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Travel
+year: 2027
 ---
 
 <style>
@@ -41,6 +42,6 @@ title: Travel
             <p>to follow</p>
         </section>
 
-        {% include sidebar.html %}
+        {% include {{ page.year }}/sidebar.html %}
     </aside>
 </div>

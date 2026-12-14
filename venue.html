@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Venue
+year: 2027
 ---
 
 <style>
@@ -83,6 +84,6 @@ title: Venue
             </ul>
         </div>
 
-        {% include sidebar.html %}
+        {% include {{ page.year }}/sidebar.html %}
     </aside>
 </div>

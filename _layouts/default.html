@@ -1,9 +1,10 @@
+{% assign event = site.data[page.year].event %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }} | APF 2026</title>
+    <title>{{ page.title }} | APF {{ event.edition }}</title>
     <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
     <link rel="icon" type="image/x-icon" href="{{ '/images/favicon.ico' | relative_url }}">
 </head>
@@ -11,22 +12,22 @@
     <header>
         <div class="header-inner">
             <div class="logo-area">
-                <a href="{{ '/' | relative_url }}"><img src="{{ '/images/left_logo.png' | relative_url }}" alt="APF 2026 Logo"></a>
+                <a href="{{ '/' | relative_url }}"><img src="{{ event.logo | relative_url }}" alt="APF {{ page.year }} Logo"></a>
                 <div class="logo-text">
-                    <h1>Annual Privacy Forum 2026</h1>
-                    <p>9-10 September 2026 | Salzburg, Austria</p>
+                    <h1>{{ event.name }}</h1>
+                    <p>{{ event.dates }} | {{ event.location }}</p>
                 </div>
             </div>
             <button class="mobile-toggle" aria-label="Toggle Menu">
                 <span></span><span></span><span></span>
             </button>
-            {% include nav.html %}
+            {% include {{ page.year }}/nav.html %}
         </div>
     </header>
 
     {{ content }}
 
-    {% include footer.html %}
+    {% include {{ page.year }}/footer.html %}
     <script src="{{ '/js/script.js' | relative_url }}"></script>
 </body>
 </html>

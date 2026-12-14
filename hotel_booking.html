@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Hotel Booking
+year: 2027
 ---
 
 <style>
@@ -51,6 +52,6 @@ title: Hotel Booking
             </ul>
         </div>
 
-        {% include sidebar.html %}
+        {% include {{ page.year }}/sidebar.html %}
     </aside>
 </div>

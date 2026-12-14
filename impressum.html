@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Impressum
+year: 2027
 ---
 
 <div class="container">
@@ -16,6 +17,6 @@ title: Impressum
             <p>Need to contact the organizers directly?</p>
             <a href="mailto:[Email]" class="btn" style="width: 100%; text-align: center;">Email Us</a>
         </div>
-        {% include sidebar.html %}
+        {% include {{ page.year }}/sidebar.html %}
     </aside>
 </div>
