@@ -31,8 +31,8 @@ title: Committees
         <hr style="margin: 50px 0; border: 0; border-top: 1px solid #eee;">
 
         <h3>Program Committee</h3>
-        {% assign pc_chairs = site.data.archive[page.year].program_committee | where: "role", "chair" %}
-        {% assign pc_members = site.data.archive[page.year].program_committee | where: "role", "member" | sort: "last_name" %}
+        {% assign pc_chairs = site.data[page.year].program_committee | where: "role", "chair" %}
+        {% assign pc_members = site.data[page.year].program_committee | where: "role", "member" | sort: "last_name" %}
 
         <h4>Chairs</h4>
         <ul class="committee-list committee-list-chairs">
