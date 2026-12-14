@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Committees
-year: 2026
 ---
 
 <div class="container">
@@ -12,7 +11,7 @@ year: 2026
 
         <h3>Organizing Committee</h3>
         <div class="speakers-grid">
-            {% for person in site.data.archive.[page.year].organizers %}
+            {% for person in site.data.archive[page.year].organizers %}
             <div class="speaker-card">
                 {% if person.webpage %}
                 <a href="{{ person.webpage }}" target="_blank" rel="noopener noreferrer">
@@ -32,8 +31,8 @@ year: 2026
         <hr style="margin: 50px 0; border: 0; border-top: 1px solid #eee;">
 
         <h3>Program Committee</h3>
-        {% assign pc_chairs = site.data.archive.[page.year].program_committee | where: "role", "chair" %}
-        {% assign pc_members = site.data.archive.[page.year].program_committee | where: "role", "member" | sort: "last_name" %}
+        {% assign pc_chairs = site.data.archive[page.year].program_committee | where: "role", "chair" %}
+        {% assign pc_members = site.data.archive[page.year].program_committee | where: "role", "member" | sort: "last_name" %}
 
         <h4>Chairs</h4>
         <ul class="committee-list committee-list-chairs">
