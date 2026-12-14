@@ -1,29 +1,30 @@
 ---
 layout: default
 title: Programme
+year: 2026
 ---
 
-{% assign speaker_wojciech = site.data.speakers | where: "image", "wiewiorowski.jpg" | first %}
-{% assign speaker_luca = site.data.speakers | where: "image", "tagliaretti.jpg" | first %}
-{% assign speaker_helmut = site.data.speakers | where: "image", "leopold.jpg" | first %}
-{% assign speaker_matthias = site.data.speakers | where: "image", "schmidl.jpg" | first %}
-{% assign speaker_jelena = site.data.speakers | where: "image", "burnik.png" | first %}
-{% assign speaker_katarzyna = site.data.speakers | where: "image", "prusak.jpg" | first %}
-{% assign speaker_prokopios = site.data.speakers | where: "image", "drogkaris.jpg" | first %}
-{% assign speaker_irene = site.data.speakers | where: "image", "kamara.jpg" | first %}
-{% assign speaker_jan = site.data.speakers | where: "image", "schallaboeck.jpg" | first %}
-{% assign speaker_konstantinos = site.data.speakers | where: "image", "limniotis.png" | first %}
-{% assign speaker_dina = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Dina Kampouraki" | first %}
-{% assign speaker_marit = site.data.speakers | where: "image", "hansen.jpg" | first %}
-{% assign speaker_max = site.data.speakers | where: "image", "MaxSchrems.jpg" | first %}
-{% assign speaker_teresa = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Teresa Martinez" | first %}
-{% assign speaker_andreea = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Andreea Șerban" | first %}
-{% assign organizer_frank = site.data.organizers | where: "image", "pallas.png" | first %}
-{% assign organizer_nicola = site.data.organizers | where: "name", "Nicola Leschke" | first %}
-{% assign organizer_narges = site.data.organizers | where: "name", "Narges Arastouei" | first %}
-{% assign organizer_kai = site.data.organizers | where: "name", "Kai Rannenberg" | first %}
-{% assign organizer_michael = site.data.organizers | where: "name", "Michael Friedewald" | first %}
-{% assign organizer_meiko = site.data.organizers | where: "name", "Meiko Jensen" | first %}
+{% assign speaker_wojciech = site.data.archive[page.year].speakers | where: "image", "wiewiorowski.jpg" | first %}
+{% assign speaker_luca = site.data.archive[page.year].speakers | where: "image", "tagliaretti.jpg" | first %}
+{% assign speaker_helmut = site.data.archive[page.year].speakers | where: "image", "leopold.jpg" | first %}
+{% assign speaker_matthias = site.data.archive[page.year].speakers | where: "image", "schmidl.jpg" | first %}
+{% assign speaker_jelena = site.data.archive[page.year].speakers | where: "image", "burnik.png" | first %}
+{% assign speaker_katarzyna = site.data.archive[page.year].speakers | where: "image", "prusak.jpg" | first %}
+{% assign speaker_prokopios = site.data.archive[page.year].speakers | where: "image", "drogkaris.jpg" | first %}
+{% assign speaker_irene = site.data.archive[page.year].speakers | where: "image", "kamara.jpg" | first %}
+{% assign speaker_jan = site.data.archive[page.year].speakers | where: "image", "schallaboeck.jpg" | first %}
+{% assign speaker_konstantinos = site.data.archive[page.year].speakers | where: "image", "limniotis.png" | first %}
+{% assign speaker_dina = site.data.archive[page.year].speakers | where: "image", "noPicture.png" | where: "name", "Dina Kampouraki" | first %}
+{% assign speaker_marit = site.data.archive[page.year].speakers | where: "image", "hansen.jpg" | first %}
+{% assign speaker_max = site.data.archive[page.year].speakers | where: "image", "MaxSchrems.jpg" | first %}
+{% assign speaker_teresa = site.data.archive[page.year].speakers | where: "image", "noPicture.png" | where: "name", "Teresa Martinez" | first %}
+{% assign speaker_andreea = site.data.archive[page.year].speakers | where: "image", "noPicture.png" | where: "name", "Andreea Șerban" | first %}
+{% assign organizer_frank = site.data.archive[page.year].organizers | where: "image", "pallas.png" | first %}
+{% assign organizer_nicola = site.data.archive[page.year].organizers | where: "name", "Nicola Leschke" | first %}
+{% assign organizer_narges = site.data.archive[page.year].organizers | where: "name", "Narges Arastouei" | first %}
+{% assign organizer_kai = site.data.archive[page.year].organizers | where: "name", "Kai Rannenberg" | first %}
+{% assign organizer_michael = site.data.archive[page.year].organizers | where: "name", "Michael Friedewald" | first %}
+{% assign organizer_meiko = site.data.archive[page.year].organizers | where: "name", "Meiko Jensen" | first %}
 
 {% capture speaker_wojciech_link %}<a href="{{ speaker_wojciech.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_wojciech.name }}</a>{% endcapture %}
 {% capture speaker_luca_link %}<a href="{{ speaker_luca.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_luca.name }}</a>{% endcapture %}

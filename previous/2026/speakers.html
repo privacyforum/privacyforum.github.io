@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Speakers
+year: 2026
 ---
 
 <div class="container">
@@ -10,7 +11,7 @@ title: Speakers
             <p>APF 2026 features a distinguished lineup of experts in the field of privacy and data protection. Please find confirmed speakers below.</p>
         </section>
         <div class="speakers-grid">
-            {% for speaker in site.data.speakers %}
+            {% for speaker in site.data.archive[page.year].speakers %}
             <div class="speaker-card">
                 {% if speaker.webpage and speaker.webpage != "#" %}
                 <a href="{{ speaker.webpage }}" target="_blank" rel="noopener noreferrer">
@@ -25,5 +26,5 @@ title: Speakers
             {% endfor %}
         </div>
     </main>
-    {% include sidebar.html %}
+    {% include archive/{{page.year}}/sidebar.html %}
 </div>
