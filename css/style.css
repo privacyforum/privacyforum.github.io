@@ -224,7 +224,6 @@ nav ul li ul li a:hover {
 .hero-full {
     width: 100%;
     position: relative;
-    background: no-repeat center center;
     background-size: cover;
     height: 400px;
     display: flex;
