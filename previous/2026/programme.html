@@ -1,0 +1,537 @@
+---
+layout: default
+title: Programme
+---
+
+{% assign speaker_wojciech = site.data.speakers | where: "image", "wiewiorowski.jpg" | first %}
+{% assign speaker_luca = site.data.speakers | where: "image", "tagliaretti.jpg" | first %}
+{% assign speaker_helmut = site.data.speakers | where: "image", "leopold.jpg" | first %}
+{% assign speaker_matthias = site.data.speakers | where: "image", "schmidl.jpg" | first %}
+{% assign speaker_jelena = site.data.speakers | where: "image", "burnik.png" | first %}
+{% assign speaker_katarzyna = site.data.speakers | where: "image", "prusak.jpg" | first %}
+{% assign speaker_prokopios = site.data.speakers | where: "image", "drogkaris.jpg" | first %}
+{% assign speaker_irene = site.data.speakers | where: "image", "kamara.jpg" | first %}
+{% assign speaker_jan = site.data.speakers | where: "image", "schallaboeck.jpg" | first %}
+{% assign speaker_konstantinos = site.data.speakers | where: "image", "limniotis.png" | first %}
+{% assign speaker_dina = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Dina Kampouraki" | first %}
+{% assign speaker_marit = site.data.speakers | where: "image", "hansen.jpg" | first %}
+{% assign speaker_max = site.data.speakers | where: "image", "MaxSchrems.jpg" | first %}
+{% assign speaker_teresa = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Teresa Martinez" | first %}
+{% assign speaker_andreea = site.data.speakers | where: "image", "noPicture.png" | where: "name", "Andreea Șerban" | first %}
+{% assign organizer_frank = site.data.organizers | where: "image", "pallas.png" | first %}
+{% assign organizer_nicola = site.data.organizers | where: "name", "Nicola Leschke" | first %}
+{% assign organizer_narges = site.data.organizers | where: "name", "Narges Arastouei" | first %}
+{% assign organizer_kai = site.data.organizers | where: "name", "Kai Rannenberg" | first %}
+{% assign organizer_michael = site.data.organizers | where: "name", "Michael Friedewald" | first %}
+{% assign organizer_meiko = site.data.organizers | where: "name", "Meiko Jensen" | first %}
+
+{% capture speaker_wojciech_link %}<a href="{{ speaker_wojciech.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_wojciech.name }}</a>{% endcapture %}
+{% capture speaker_luca_link %}<a href="{{ speaker_luca.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_luca.name }}</a>{% endcapture %}
+{% capture speaker_helmut_link %}<a href="{{ speaker_helmut.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_helmut.name }}</a>{% endcapture %}
+{% capture speaker_matthias_link %}<a href="{{ speaker_matthias.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_matthias.name }}</a>{% endcapture %}
+{% capture speaker_jelena_link %}<a href="{{ speaker_jelena.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_jelena.name }}</a>{% endcapture %}
+{% capture speaker_katarzyna_link %}<a href="{{ speaker_katarzyna.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_katarzyna.name }}</a>{% endcapture %}
+{% capture speaker_prokopios_link %}<a href="{{ speaker_prokopios.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_prokopios.name }}</a>{% endcapture %}
+{% capture speaker_irene_link %}<a href="{{ speaker_irene.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_irene.name }}</a>{% endcapture %}
+{% capture speaker_jan_link %}<a href="{{ speaker_jan.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_jan.name }}</a>{% endcapture %}
+{% capture speaker_konstantinos_link %}<a href="{{ speaker_konstantinos.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_konstantinos.name }}</a>{% endcapture %}
+{% capture speaker_dina_link %}<a href="{{ speaker_dina.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_dina.name }}</a>{% endcapture %}
+{% capture speaker_marit_link %}<a href="{{ speaker_marit.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_marit.name }}</a>{% endcapture %}
+{% capture speaker_max_link %}<a href="{{ speaker_max.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_max.name }}</a>{% endcapture %}
+{% capture speaker_teresa_link %}<a href="{{ speaker_teresa.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_teresa.name }}</a>{% endcapture %}
+{% capture speaker_andreea_link %}<a href="{{ speaker_andreea.webpage }}" target="_blank" rel="noopener noreferrer">{{ speaker_andreea.name }}</a>{% endcapture %}
+{% capture speaker_bernhard_link %}<a href="https://www.plus.ac.at/die-universitaet/universitaetsleitung/rektorat/rektor/" target="_blank" rel="noopener noreferrer">Bernhard Fügenschuh</a>{% endcapture %}
+{% capture organizer_frank_link %}<a href="{{ organizer_frank.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_frank.name }}</a>{% endcapture %}
+{% capture organizer_nicola_link %}<a href="{{ organizer_nicola.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_nicola.name }}</a>{% endcapture %}
+{% capture organizer_narges_link %}<a href="{{ organizer_narges.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_narges.name }}</a>{% endcapture %}
+{% capture organizer_kai_link %}<a href="{{ organizer_kai.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_kai.name }}</a>{% endcapture %}
+{% capture organizer_michael_link %}<a href="{{ organizer_michael.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_michael.name }}</a>{% endcapture %}
+{% capture organizer_meiko_link %}<a href="{{ organizer_meiko.webpage }}" target="_blank" rel="noopener noreferrer">{{ organizer_meiko.name }}</a>{% endcapture %}
+<style>
+    .container > main {
+        min-width: 0;
+    }
+
+    .programme-note {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        border-left: 4px solid var(--intense-cherry);
+        border-radius: 8px;
+        padding: 18px 20px;
+        margin-bottom: 30px;
+    }
+
+    .programme-note h3 {
+        margin-top: 0;
+        margin-bottom: 8px;
+    }
+
+    .programme-note p {
+        margin: 0;
+    }
+
+    .programme-intro {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        border-radius: 8px;
+        padding: 22px 24px;
+        margin-bottom: 24px;
+    }
+
+    .programme-intro p:last-child {
+        margin-bottom: 0;
+    }
+
+    .event-details {
+        margin: 12px 0 0;
+        padding-left: 20px;
+    }
+
+    .event-details li {
+        margin-bottom: 4px;
+    }
+
+    .programme-day {
+        margin-top: 40px;
+    }
+
+    .programme-day h3 {
+        margin-bottom: 0;
+    }
+
+    .agenda-scroll {
+        width: 100%;
+        overflow-x: auto;
+        margin-top: 16px;
+        border: 1px solid var(--border-light);
+        background: var(--white);
+    }
+
+    table.agenda {
+        width: 100%;
+        min-width: 820px;
+        border-collapse: collapse;
+        margin-top: 0;
+        background: var(--white);
+        border: none;
+        font-size: 0.95rem;
+        table-layout: fixed;
+    }
+
+    table.agenda th {
+        background: var(--baltic-blue);
+        color: #fff;
+        padding: 12px;
+        text-align: left;
+    }
+
+    table.agenda th:first-child,
+    table.agenda th:nth-child(2),
+    table.agenda th:last-child {
+        text-align: center;
+    }
+
+    .agenda-time {
+        width: 13%;
+    }
+
+    .agenda-slot {
+        width: 19%;
+    }
+
+    .agenda-details {
+        width: 50%;
+    }
+
+    .agenda-chair {
+        width: 18%;
+    }
+
+    table.agenda td {
+        border-bottom: 1px solid #eee;
+        padding: 12px;
+        vertical-align: top;
+    }
+
+    table.agenda tbody:last-of-type tr:last-child td {
+        border-bottom: none;
+    }
+
+    table.agenda tr:hover {
+        background-color: #f7fafc;
+    }
+
+    table.agenda tbody.agenda-session-group:hover td {
+        background-color: #f7fafc;
+    }
+
+    .time-col {
+        white-space: nowrap;
+        font-weight: bold;
+        color: var(--intense-cherry);
+    }
+
+    .slot-col {
+        font-weight: bold;
+        color: var(--baltic-blue);
+    }
+
+    table.agenda td.time-col,
+    table.agenda td.slot-col {
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .details-col,
+    .chair-col {
+        overflow-wrap: anywhere;
+    }
+
+    table.agenda td.chair-col {
+        font-weight: 400;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    table.agenda td.chair-col a {
+        font-weight: 400;
+    }
+
+    .paper-duration {
+        display: inline-block;
+        margin-left: 0.35rem;
+        color: var(--intense-cherry);
+        font-weight: 700;
+        white-space: nowrap;
+    }
+
+    .paper-duration-short {
+        color: var(--intense-cherry);
+        font-weight: 700;
+    }
+
+    .session-break {
+        color: #555;
+        font-weight: 600;
+    }
+
+    .session-speakers {
+        list-style: none;
+        margin: 0;
+        padding-left: 0;
+    }
+
+    .session-speakers li + li {
+        margin-top: 2px;
+    }
+
+    .session-detail {
+        display: block;
+        margin-top: 6px;
+    }
+
+    .paper-authors {
+        font-weight: 400;
+    }
+
+    @media (max-width: 700px) {
+        .agenda-scroll {
+            -webkit-overflow-scrolling: touch;
+        }
+    }
+</style>
+
+<div class="container">
+    <main>
+        <section class="hero">
+            <h2>Conference Programme</h2>
+            <p>The APF program comprises consciously curated invited talks and keynotes by outstanding authority representatives, practitioners, researchers and other privacy stakeholders, complemented by presentations of scientific papers carefully selected by the PC and one legislation-oriented panel. Of the selected scientific papers, the program foresees 30 minutes for full and 20 minutes for short papers.</p>
+            <p>Together, these contributions provide comprehensive and multifaceted perspectives to this year’s theme <strong>“Ten Years of GDPR – Engineering the Future”</strong>. Contributions originate from – inter alia – law, technology, and social sciences, together stipulating the unique inter- and transdisciplinary exchange and discourse that APF is specifically known for.</p>
+            <p>The program is continuously being refined and completed, particularly with updated talk titles.</p>
+        </section>
+
+
+        <section class="programme-note">
+            <h3>Opening Event</h3>
+            <p>On the evening of September 8 – thus closing the traditional pre-APF IPEN event organized by the European Data Protection Supervisor, and at the same time welcoming all APF participants – the city of Salzburg and state of Salzburg jointly invite to a <strong>fine classical concert in the stunning marble hall (“Marmorsaal”) of Mirabell Castle.</strong> Drinks and small snacks will presumably be available to buy before the concert.</p>
+            <ul class="event-details">
+                <li><strong>When:</strong> September 8, 18:00 – 19:00</li>
+                <li><strong>Where:</strong> <a href="https://www.openstreetmap.org/search?query=Schloss+Mirabell&zoom=17&minlon=13.051156997680666&minlat=47.79394255450828&maxlon=13.061134815216066&maxlat=47.7981516342928#map=19/47.805547/13.042052" target="_blank" rel="noopener noreferrer">Mirabell Castle, Marmorsaal</a></li>
+                <li><strong>How to get there:</strong> Organized walk from conference location or individual arrival</li>
+                <li><strong>Sponsored by:</strong> City of Salzburg and state of Salzburg</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Day 1 - Wednesday, 9 September 2026</h3>
+            <div class="agenda-scroll">
+                <table class="agenda">
+                    <colgroup>
+                        <col class="agenda-time">
+                        <col class="agenda-slot">
+                        <col class="agenda-details">
+                        <col class="agenda-chair">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Slot Type</th>
+                            <th>Speaker(s) / Title</th>
+                            <th>Chair / Moderator</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">08:00-09:00</td>
+                            <td class="slot-col session-break">Registration - Welcome Coffee</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">09:00-09:45</td>
+                            <td class="slot-col">Opening Remarks & Welcome Addresses & Welcome Keynote</td>
+                            <td class="details-col">
+                                <ul class="session-speakers">
+                                    <li>{{ speaker_bernhard_link }}, Rector, University of Salzburg</li>
+                                    <li>{{ speaker_luca_link }}</li>
+                                    <li>{{ speaker_wojciech_link }}</li>
+                                </ul>
+                                <span class="session-detail">APF 2026: Ten Years of the GDPR - Engineering the Future</span>
+                            </td>
+                            <td class="chair-col">{{ organizer_frank_link }}</td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="2">09:45-10:45</td>
+                            <td class="slot-col" rowspan="2">Paper Session I</td>
+                            <td class="details-col"><span class="paper-authors">Tanel Mällo, Ainika Harro and Liina Kamm</span><span class="session-detail">Transparency and Intervenability in Privacy Engineering: From Research Gap to GDPR Challenge <span class="paper-duration">(30 min)</span></span></td>
+                            <td class="chair-col" rowspan="2">Nils Gruschka</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Giuseppe D'Acquisto and Fabio Ricciato</span><span class="session-detail">Relativizing the Notion of Personal Data: A Proposed Framework for Data Sharing <span class="paper-duration">(30 min)</span></span></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">10:45-11:15</td>
+                            <td class="slot-col session-break">Coffee Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">11:15-12:15</td>
+                            <td class="slot-col">Keynote</td>
+                            <td class="details-col">{{ speaker_helmut_link }}<span class="session-detail">From Data Privacy to Data Sovereignty – the next big development of the Internet</span></td>
+                            <td class="chair-col">{{ organizer_michael_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">12:15-13:15</td>
+                            <td class="slot-col session-break">Lunch Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">13:15-14:00</td>
+                            <td class="slot-col">Invited Talk</td>
+                            <td class="details-col">{{ speaker_matthias_link }}<span class="session-detail">Roles and Competences of Data Protection Authorities under the AI Act (<a href="{{ '/slides/Schmidl_Presentation_DSB_APF_2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Slides</a>)</span></td>
+                            <td class="chair-col">{{ organizer_nicola_link }}</td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="3">14:00-15:30</td>
+                            <td class="slot-col" rowspan="3">Paper Session II</td>
+                            <td class="details-col"><span class="paper-authors">Vanessa Fiedler and Zoltán Mann</span><span class="session-detail">Secure and Explainable Inference with Neural Networks <span class="paper-duration">(30 min)</span></span></td>
+                            <td class="chair-col" rowspan="3">Stefan Schiffner</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Kristina Magnussen and Rainer Böhme</span><span class="session-detail">Personal Data Accuracy Is a Blind Spot in LLM Privacy Research <span class="paper-duration">Opinion paper (30 min)</span></span></td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Niklas Zapatka, Moritz Kirschte, Sebastian Meiser, Bud P. Bruegger, Harald Zwingelberg and Esfandiar Mohammadi</span><span class="session-detail">Understanding Differential Privacy in Terms of Crowd Size Preservation <span class="paper-duration">(30 min)</span></span></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">15:30-16:00</td>
+                            <td class="slot-col session-break">Coffee Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="3">16:00-17:20</td>
+                            <td class="slot-col" rowspan="3">Paper Session III</td>
+                            <td class="details-col"><span class="paper-authors">David Martínez, Eusebi Calle and Dolors Canals Ametller</span><span class="session-detail">The Web Tracking Score: A GDPR-Aligned Metric to Benchmark Privacy and Data Protection <span class="paper-duration">(30 min)</span></span></td>
+                            <td class="chair-col" rowspan="3">Ina Schiering</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Sascha Löbner, Eleftherios Eleftheriadis, Jens Lindemann, Hannes Federrath and Kai Rannenberg</span><span class="session-detail">Designing Privacy-Preserving Smart Home Intrusion Detection Through User Acceptance Criteria: An Action Design Research Study <span class="paper-duration">(30 min)</span></span></td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Henrik Graßhoff, Malte Hansen, Meiko Jensen and Sara Ramezanian</span><span class="session-detail">Models in the Dark: Rectification and Erasure under GDPR in ML Supply Chains <span class="paper-duration paper-duration-short">Short paper (20 min)</span></span></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">17:20-18:00</td>
+                            <td class="slot-col">Invited Talk</td>
+                            <td class="details-col">{{ speaker_marit_link }}<span class="session-detail">Security by Design and the GDPR - Pretty Much Best Friends? (<a href="{{ '/slides/20260909_Security+DP_Best-Friends_APF_Salzburg_Hansen.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Slides</a>)</span></td>
+                            <td class="chair-col">{{ organizer_kai_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">18:05</td>
+                            <td class="slot-col session-break">Social Event</td>
+                            <td class="details-col">Guided city tour and DuckDuckGo-sponsored conference dinner</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <section class="programme-day">
+            <h3>Day 2 - Thursday, 10 September 2026</h3>
+            <div class="agenda-scroll">
+                <table class="agenda">
+                    <colgroup>
+                        <col class="agenda-time">
+                        <col class="agenda-slot">
+                        <col class="agenda-details">
+                        <col class="agenda-chair">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Slot Type</th>
+                            <th>Speaker(s) / Title</th>
+                            <th>Chair / Moderator</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">08:30-09:00</td>
+                            <td class="slot-col session-break">Welcome Coffee</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="2">09:00-10:00</td>
+                            <td class="slot-col" rowspan="2">Paper Session IV</td>
+                            <td class="details-col"><span class="paper-authors">Markus Sullivan</span><span class="session-detail">Enforcement, Market Distortion, and the Danger of Reforming Fundamental Rights Under Pressure <span class="paper-duration">(30 min)</span></span></td>
+                            <td class="chair-col" rowspan="2">Massimo Attoresi</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Yana Dimova, Vincent Toubiana, Tom Van Goethem, Lieven Desmet and Wouter Joosen</span><span class="session-detail">A History of GDPR Cookie Banner Compliance: The Roles of Publishers, Regulators and CMPs <span class="paper-duration">(30 min)</span></span></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">10:00-11:00</td>
+                            <td class="slot-col">Keynote</td>
+                            <td class="details-col">{{ speaker_max_link }}<span class="session-detail">Digital Omnibus: Background</span></td>
+                            <td class="chair-col">{{ speaker_marit_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">11:00-11:30</td>
+                            <td class="slot-col session-break">Coffee Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">11:30-12:30</td>
+                            <td class="slot-col">Panel</td>
+                            <td class="details-col">
+                                <ul class="session-speakers">
+                                    <li>{{ speaker_jelena_link }}</li>
+                                    <li>{{ speaker_katarzyna_link }}</li>
+                                    <li>{{ speaker_dina_link }}</li>
+                                    <li>{{ speaker_andreea_link }}</li>
+                                </ul>
+                                <span class="session-detail">Facilitating Breach and Incident Reporting</span>
+                            </td>
+                            <td class="chair-col">{{ speaker_prokopios_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">12:30-13:30</td>
+                            <td class="slot-col session-break">Lunch Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="2">13:30-14:30</td>
+                            <td class="slot-col" rowspan="2">Invited Talks</td>
+                            <td class="details-col">
+                                {{ speaker_konstantinos_link }}, {{ speaker_teresa_link }}
+                                <span class="session-detail">Secure Processing Environments: Joint Report from the Hellenic and Spanish Data Protection Authorities</span>
+                            </td>
+                            <td class="chair-col" rowspan="2">{{ organizer_narges_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col">
+                                {{ speaker_jan_link }}
+                                <span class="session-detail">ISO/IEC JTC 1/SC 44 Consumer Protection in the Field of Privacy by Design</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                    <tbody class="agenda-session-group">
+                        <tr>
+                            <td class="time-col" rowspan="2">14:30-15:30</td>
+                            <td class="slot-col" rowspan="2">Paper Session V</td>
+                            <td class="details-col"><span class="paper-authors">Soheil Human</span><span class="session-detail">A Rights-First Path to Privacy by Architecture: Proposed Article 88b GDPR and the Case for Advanced Data Protection Control (ADPC) <span class="paper-duration">Opinion paper (30 min)</span></span></td>
+                            <td class="chair-col" rowspan="2">Malte Hansen</td>
+                        </tr>
+                        <tr>
+                            <td class="details-col"><span class="paper-authors">Ramona Adair, Harald Zwingelberg, Michael Friedewald and Ina Schiering</span><span class="session-detail">Informed Consent by Design: Developer-Oriented Privacy Best Practices for GDPR Compliant mHealth Applications <span class="paper-duration">(30 min)</span></span></td>
+                        </tr>
+                    </tbody>
+                    <tbody>
+                        <tr>
+                            <td class="time-col">15:30-16:00</td>
+                            <td class="slot-col session-break">Coffee Break</td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">16:00-16:30</td>
+                            <td class="slot-col">Invited Talk</td>
+                            <td class="details-col">{{ speaker_irene_link }}<span class="session-detail">Design Obligations in Data Protection and Cybersecurity as Responsible Digitalization</span></td>
+                            <td class="chair-col">{{ organizer_meiko_link }}</td>
+                        </tr>
+                        <tr>
+                            <td class="time-col">16:30-17:00</td>
+                            <td class="slot-col session-break">Closing Remarks</td>
+                            <td class="details-col">Concluding Remarks and Best Paper Award</td>
+                            <td class="chair-col">{{ organizer_frank_link }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="programme-intro programme-day">
+            <h3>Social Programme</h3>
+            <p>In addition to the technical program, APF 2026 also comprises agenda items dedicated to celebrating Salzburg’s rich and world-renowned cultural heritage, socializing, and networking in mind-stimulating environments:</p>
+            <ul>
+                <li><span class="deadline">08.09.</span> Opening Event: 6PM Classical Concert (see above)</li>
+                <li><span class="deadline">09.09.</span> Social Event: 6:05PM guided tour (sponsored by Salzburg Convention Bureau) through the city center to the conference dinner location, followed by the DuckDuckGo-sponsored APF conference dinner at 7:15PM in the <a href="https://imlauer.com/pitterkeller/?lang=en" target="_blank" rel="noopener noreferrer">PitterKeller</a>, Rainerstraße 6, Salzburg.</li>
+            </ul>
+        </section>
+        </main>
+
+    <aside>
+        <div class="sidebar-box">
+            <h3>Download</h3>
+            <p>Download the full APF 2026 programme.</p>
+            <a href="{{ '/images/APF_Program_Booklet.pdf' | relative_url }}" class="btn" download>Download PDF</a>
+        </div>
+        {% include sidebar.html %}
+    </aside>
+</div>

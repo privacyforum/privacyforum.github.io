@@ -1,0 +1,141 @@
+---
+layout: default
+title: Registration
+---
+
+<style>
+    .registration-card {
+        background: var(--white);
+        border: 1px solid var(--border-light);
+        border-left: 4px solid var(--baltic-blue);
+        border-radius: 8px;
+        padding: 20px 22px;
+        margin: 24px 0;
+    }
+
+    .registration-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 18px 0 24px;
+        background: var(--white);
+        border: 1px solid var(--border-light);
+    }
+
+    .registration-table th {
+        background: var(--baltic-blue);
+        color: var(--white);
+        text-align: left;
+        padding: 12px;
+    }
+
+    .registration-table td {
+        border-top: 1px solid var(--border-light);
+        padding: 12px;
+        vertical-align: top;
+    }
+
+    .registration-table td:not(:first-child),
+    .registration-table th:not(:first-child) {
+        text-align: right;
+        white-space: nowrap;
+    }
+
+    .registration-table small {
+        color: #555;
+        display: block;
+        margin-top: 4px;
+        line-height: 1.45;
+    }
+
+    .registration-important-label {
+        color: var(--intense-cherry);
+    }
+
+    @media (max-width: 700px) {
+        .registration-table {
+            font-size: 0.92rem;
+        }
+
+        .registration-table th,
+        .registration-table td {
+            padding: 10px 8px;
+        }
+    }
+</style>
+
+<div class="container">
+    <main>
+        <section class="hero">
+            <h2>Registration</h2>
+            <p>Registration information for APF 2026.</p>
+        </section>
+
+        <section>
+            <h3>Participation Fees</h3>
+            <p>We offer two different types of tickets, all of which are subject to reduced early-bird rates until <strong class="deadline">Sunday, July 19, 2026</strong>.</p>
+
+            <table class="registration-table">
+                <thead>
+                    <tr>
+                        <th>Ticket type</th>
+                        <th>Early bird</th>
+                        <th>Full rate</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Regular ticket (brutto)</td>
+                        <td>384&nbsp;&euro;</td>
+                        <td>434&nbsp;&euro;</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Supporter ticket (brutto)
+                            <small>Get one ticket for yourself and sponsor a further student's APF admission. You may select the supported student yourself or leave nominations to us. Further details may be clarified via e-mail.</small>
+                        </td>
+                        <td>485&nbsp;&euro;</td>
+                        <td>525&nbsp;&euro;</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            Social Program Ticket
+                            <small>Accompanying person - social program only</small>
+                        </td>
+                        <td>-</td>
+                        <td>75&nbsp;&euro;</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p>Subject to availability, we might be able to offer a discount for (PhD) students. If that is of interest to you, please contact <a href="mailto:nicola.leschke@plus.ac.at">nicola.leschke@plus.ac.at</a>.</p>
+
+            <div class="registration-card">
+                <h3>Registration Tool</h3>
+                <p>Registration and payment are handled by the University of Salzburg's event management system. We provide a step-by-step guide for the system. To change the language of the registration site to English, please use the button in the top-right corner.</p>
+                <p><strong class="registration-important-label">Important:</strong> <strong>Please follow the step-by-step instructions to complete your registration.</strong></p>
+                <p><a href="{{ '/files/registration_tool_public.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">Registration process (PDF)</a></p>
+                <p><a href="https://axapp.sbg.ac.at/ords/f?p=1450:1020:::NO:1020:P1020_ID:16668" class="btn" target="_blank" rel="noopener noreferrer">Register for APF 2026</a></p>
+                <p>Register here for the co-located <a href="https://ec.europa.eu/eusurvey/runner/IPEN2026" target="_blank" rel="noopener noreferrer">IPEN event</a> on September 8. <strong>Registration is free of charge.</strong></p>
+            </div>
+        </section>
+    </main>
+
+    <aside>
+        <div class="sidebar-box">
+            <h3>Attendance</h3>
+            <img src="{{ '/images/salz.jpg' | relative_url }}" alt="Salzburg venue">
+            <p><strong>Unipark Nonntal</strong><br>
+            Erzabt-Klotz-Straße 1<br>
+            5020 Salzburg, Austria</p>
+            <p><a href="{{ '/venue.html' | relative_url }}">Venue</a><br>
+            <a href="{{ '/hotel_booking.html' | relative_url }}">Hotel Booking</a><br>
+            <a href="{{ '/travel.html' | relative_url }}">Travel Info</a></p>
+        </div>
+
+        <div class="sidebar-box">
+            <h3>Support</h3>
+            <p>For registration issues, contact <a href="mailto:apf2026@easychair.org">apf2026@easychair.org</a> or use the <a href="{{ '/contact.html' | relative_url }}">Contact page</a>.</p>
+        </div>
+        {% include sidebar.html %}
+    </aside>
+</div>

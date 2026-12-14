@@ -1,0 +1,29 @@
+---
+layout: default
+title: Speakers
+---
+
+<div class="container">
+    <main>
+        <section class="hero">
+            <h2>Speakers</h2>
+            <p>APF 2026 features a distinguished lineup of experts in the field of privacy and data protection. Please find confirmed speakers below.</p>
+        </section>
+        <div class="speakers-grid">
+            {% for speaker in site.data.speakers %}
+            <div class="speaker-card">
+                {% if speaker.webpage and speaker.webpage != "#" %}
+                <a href="{{ speaker.webpage }}" target="_blank" rel="noopener noreferrer">
+                {% endif %}
+                <img src="{{ '/images/' | append: speaker.image | relative_url }}" alt="{{ speaker.name }}"{% if speaker.image == "MaxSchrems.jpg" %} style="object-position:center 12%;"{% endif %}>
+                <strong>{{ speaker.name }}</strong>
+                <span>{{ speaker.affiliation }}</span>
+                {% if speaker.webpage and speaker.webpage != "#" %}
+                </a>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </main>
+    {% include sidebar.html %}
+</div>

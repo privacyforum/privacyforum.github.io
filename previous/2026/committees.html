@@ -1,0 +1,59 @@
+---
+layout: default
+title: Committees
+---
+
+<div class="container">
+    <main>
+        <section class="hero">
+            <h2>Committees</h2>
+        </section>
+
+        <h3>Organizing Committee</h3>
+        <div class="speakers-grid">
+            {% for person in site.data.organizers %}
+            <div class="speaker-card">
+                {% if person.webpage %}
+                <a href="{{ person.webpage }}" target="_blank" rel="noopener noreferrer">
+                    {% endif %}
+
+                    <img src="{{ '/images/' | append: person.image | relative_url }}" alt="{{ person.name }}">
+                    <strong>{{ person.name }}</strong>
+                    <span>{{ person.affiliation }}</span>
+
+                    {% if person.webpage %}
+                </a>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+
+        <hr style="margin: 50px 0; border: 0; border-top: 1px solid #eee;">
+
+        <h3>Program Committee</h3>
+        {% assign pc_chairs = site.data.program_committee | where: "role", "chair" %}
+        {% assign pc_members = site.data.program_committee | where: "role", "member" | sort: "last_name" %}
+
+        <h4>Chairs</h4>
+        <ul class="committee-list committee-list-chairs">
+            {% for person in pc_chairs %}
+            <li>
+                <strong class="committee-name">{{ person.name }}</strong>
+                {% if person.affiliation %}<span class="committee-affiliation">{{ person.affiliation }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+
+        <h4>Members</h4>
+        <ul class="committee-list committee-list-members">
+            {% for person in pc_members %}
+            <li>
+                <strong class="committee-name">{{ person.name }}</strong>
+                {% if person.affiliation %}<span class="committee-affiliation">{{ person.affiliation }}</span>{% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </main>
+
+    {% include sidebar.html %}
+</div>
