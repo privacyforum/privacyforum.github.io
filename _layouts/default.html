@@ -12,7 +12,7 @@
     <header>
         <div class="header-inner">
             <div class="logo-area">
-                <a href="{{ '/' | relative_url }}"><img src="{{ event.logo | relative_url }}" alt="APF {{ page.year }} Logo"></a>
+                <a href="{{ '/' | relative_url }}"><img src="{{ event.logo | relative_url }}" alt="APF {{ event.year }} Logo"></a>
                 <div class="logo-text">
                     <h1>{{ event.name }}</h1>
                     <p>{{ event.dates }} | {{ event.location }}</p>
@@ -21,13 +21,13 @@
             <button class="mobile-toggle" aria-label="Toggle Menu">
                 <span></span><span></span><span></span>
             </button>
-            {% include {{ page.year }}/nav.html %}
+            {% include {{ event.year }}/nav.html %}
         </div>
     </header>
 
     {{ content }}
 
-    {% include {{ page.year }}/footer.html %}
+    {% include {{ event.year }}/footer.html %}
     <script src="{{ '/js/script.js' | relative_url }}"></script>
 </body>
 </html>
