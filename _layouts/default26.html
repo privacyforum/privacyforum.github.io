@@ -24,13 +24,13 @@
             <button class="mobile-toggle" aria-label="Toggle Menu">
                 <span></span><span></span><span></span>
             </button>
-            {% include {{ year }}/nav.html %}
+            {% include archive/{{ year }}/nav.html %}
         </div>
     </header>
 
     {{ content }}
 
-    {% include {{ year }}/footer.html %}
+    {% include archive/{{ year }}/footer.html %}
     <script src="{{ '/js/script.js' | relative_url }}"></script>
 </body>
 </html>
