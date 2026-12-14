@@ -1,0 +1,36 @@
+{% assign year = "2026" %}
+{% assign event = site.data[year].event %}
+{% assign img = '/images/' | append: page.year | append: '/' %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} | APF {{ event.edition }}</title>
+    <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+    <link rel="icon" type="image/x-icon" href="{{ img | append: 'favicon.ico' | relative_url }}">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="logo-area">
+                <a href="{{ '/' | relative_url }}"><img src="{{ img | append: 'left_logo.png' | relative_url }}" alt="APF {{ event.year }} Logo"></a>
+                <div class="logo-text">
+                    <h1>{{ event.name }}</h1>
+                    <p>{{ event.dates }} | {{ event.location }}</p>
+                </div>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+            {% include {{ year }}/nav.html %}
+        </div>
+    </header>
+
+    {{ content }}
+
+    {% include {{ year }}/footer.html %}
+    <script src="{{ '/js/script.js' | relative_url }}"></script>
+</body>
+</html>
