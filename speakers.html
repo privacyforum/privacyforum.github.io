@@ -1,7 +1,6 @@
 ---
 layout: default
 title: Speakers
-year: 2027
 ---
 
 <div class="container">
@@ -12,7 +11,7 @@ year: 2027
             <p>to follow</p>
         </section>
         <div class="speakers-grid">
-            {% for speaker in site.data.speakers %}
+            {% for speaker in site.data[page.year].speakers %}
             <div class="speaker-card">
                 {% if speaker.webpage and speaker.webpage != "#" %}
                 <a href="{{ speaker.webpage }}" target="_blank" rel="noopener noreferrer">
