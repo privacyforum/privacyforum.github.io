@@ -1,5 +1,6 @@
 {% assign year = "2027" %}
 {% assign event = site.data[year].event %}
+{% assign img = '/images/' | append: page.year | append: '/' %}
 
 <!DOCTYPE html>
 <html lang="en">
@@ -8,7 +9,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ page.title }} | APF {{ event.edition }}</title>
     <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
-    <link rel="icon" type="image/x-icon" href="{{ '/images/favicon.ico' | relative_url }}">
+    <link rel="icon" type="image/x-icon" href="{{ img | append: 'favicon.ico' | relative_url }}">
 </head>
 <body>
     <header>

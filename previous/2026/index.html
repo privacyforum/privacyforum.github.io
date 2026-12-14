@@ -3,6 +3,8 @@ layout: default
 title: Home
 ---
 
+{% assign img = '/images/' | append: page.year | append: '/' %}
+
 <div class="hero-full">
     <div class="hero-content">
         <h2>Ten Years of GDPR – Engineering the Future</h2>
@@ -72,7 +74,7 @@ title: Home
                     {% if person.webpage %}
                     <a href="{{ person.webpage }}" target="_blank" rel="noopener noreferrer">
                         {% endif %}
-                        <img src="{{ '/images/' | append: person.image | relative_url }}" alt="{{ person.name }}"{% if person.image == "MaxSchrems.jpg" %} style="object-position:center 12%;"{% endif %}>
+                        <img src="{{ img | append: person.image | relative_url }}" alt="{{ person.name }}"{% if person.image == "MaxSchrems.jpg" %} style="object-position:center 12%;"{% endif %}>
                         <strong>{{ person.name }}</strong>
                         <span>{{ person.affiliation }}</span>
                         {% if person.webpage %}
@@ -92,7 +94,7 @@ title: Home
                     {% if person.webpage %}
                     <a href="{{ person.webpage }}" target="_blank" rel="noopener noreferrer">
                         {% endif %}
-                        <img src="{{ '/images/' | append: person.image | relative_url }}" alt="{{ person.name }}">
+                        <img src="{{ img | append: person.image | relative_url }}" alt="{{ person.name }}">
                         <strong>{{ person.name }}</strong>
                         <span>{{ person.affiliation }}</span>
                         {% if person.webpage %}

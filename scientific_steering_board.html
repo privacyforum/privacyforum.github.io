@@ -3,6 +3,7 @@ layout: default
 title: Scientific Steering Boards
 ---
 
+{% assign img = '/images/' | append: page.year | append: '/' %}
 <div class="container">
     <main>
         <section class="hero">
@@ -19,7 +20,7 @@ title: Scientific Steering Boards
                 <a href="{{ chair.webpage }}" target="_blank" rel="noopener noreferrer">
                     {% endif %}
 
-                    <img src="{{ '/images/' | append: chair.image | relative_url }}" alt="{{ chair.name }}">
+                    <img src="{{ img | append: chair.image | relative_url }}" alt="{{ chair.name }}">
                     <strong>{{ chair.name }}</strong>
                     <span>{{ chair.affiliation }}</span>
 
@@ -39,7 +40,7 @@ title: Scientific Steering Boards
                 <a href="{{ person.webpage }}" target="_blank" rel="noopener noreferrer">
                     {% endif %}
 
-                    <img src="{{ '/images/' | append: person.image | relative_url }}" alt="{{ person.name }}">
+                    <img src="{{ img | append: person.image | relative_url }}" alt="{{ person.name }}">
                     <strong>{{ person.name }}</strong>
                     <span>{{ person.affiliation }}</span>
 

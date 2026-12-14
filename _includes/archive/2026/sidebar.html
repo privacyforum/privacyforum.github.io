@@ -1,34 +1,37 @@
+{% assign img = '/images/' | append: page.year | append: '/' %}
 <aside>
     <div class="sidebar-box organizers-box">
         <h3>Organizers</h3>
-        <img src="{{ '/images/tiu.jpg' | relative_url }}" alt="Tilburg University" class="tilburg-logo">
-        <img src="{{ '/images/sbg_exdigit.png' | relative_url }}" alt="University of Salzburg" class="salzburg-logo">
+        <img src="{{ img | append: 'salz_Exdigit.png' | relative_url }}" alt="Salzburg University" class="salzburg-logo">
+        <img src="{{ img | append: 'goethe_university_of_frankfurt.jpg' | relative_url }}" alt="Goethe University">
+        <img src="{{ img | append: 'platformprivatheit.jpg' | relative_url }}" alt="Plattform Privatheit">
     </div>
 
-          <!--
     <div class="sidebar-box">
-  
+        <h3>Proceedings</h3>
+        <a class="sidebar-link-image proceedings-link" href="https://link.springer.com/book/10.1007/978-3-032-35899-8" target="_blank" rel="noopener noreferrer">
+            <img src="{{ img | append: 'proceedings.png' | relative_url }}" alt="Cover of the APF 2026 proceedings: Privacy Technologies and Policy" class="proceedings-cover">
+        </a>
+    </div>
+
+    <div class="sidebar-box">
         <h3>Co-located event</h3>
         <a class="sidebar-link-image" href="https://www.edps.europa.eu/ipen-event-post-quantum-cryptography_en" target="_blank" rel="noopener noreferrer">
-            <img src="{{ '/images/ipen1.png' | relative_url }}" alt="IPEN">
+            <img src="{{ img | append: 'ipen1.png' | relative_url }}" alt="IPEN">
         </a>
         <p class="sidebar-link-caption"><a href="https://www.edps.europa.eu/ipen-event-post-quantum-cryptography_en" target="_blank" rel="noopener noreferrer">Visit IPEN event page</a></p>
-
     </div>
-        -->
 
     <div class="sidebar-box">
         <h3>Supporters</h3>
-        <img src="{{ '/images/logo20y-def-15012024-rgb_principal-version-rgb.png' | relative_url }}" alt="Enisa">
-        <img src="{{ '/images/Logo-EDPS.png' | relative_url }}" alt="European Data Protection Supervisor" style="margin-top:15px;">
-        <img src="{{ '/images/ECCC.png' | relative_url }}" alt="ECCC" style="margin-top:15px;">
+        <img src="{{ img | append: 'logo20y-def-15012024-rgb_principal-version-rgb.png' | relative_url }}" alt="Enisa">
+        <img src="{{ img | append: 'Logo-EDPS.png' | relative_url }}" alt="European Data Protection Supervisor" style="margin-top:15px;">
+        <img src="{{ img | append: 'ECCC.png' | relative_url }}" alt="ECCC" style="margin-top:15px;">
+        <img src="{{ img | append: 'stadtlogo.jpg' | relative_url }}" alt="stadt logo" style="margin-top:15px;">
+        <img src="{{ img | append: 'landsbg.png' | relative_url }}" alt="landSbg logo" style="margin-top:15px;">
+        <img src="{{ img | append: 'scb.png' | relative_url }}" alt="Salzburg Convention Bureau" style="margin-top:15px;">
+        <img src="{{ img | append: 'DuckDuckGo_Logo3.png' | relative_url }}" alt="DuckDuckGo" style="margin-top:15px;">
+       <!-- <img src="{{ img | append: 'bmftr.svg' | relative_url }}" alt="BMFT" style="margin-top:15px;">
+        <img src="{{ img | append: 'cepis.svg' | relative_url }}" alt="CEPIS" style="margin-top:15px;">-->
     </div>
-
-        <div class="sidebar-box">
-        <h3>Proceedings</h3>
-        <a class="sidebar-link-image proceedings-link" href="https://link.springer.com/book/10.1007/978-3-032-35899-8" target="_blank" rel="noopener noreferrer">
-            <img src="{{ '/images/proceedings.png' | relative_url }}" alt="Cover of the APF 2026 proceedings: Privacy Technologies and Policy" class="proceedings-cover">
-        </a>
-    </div>
-
 </aside>
