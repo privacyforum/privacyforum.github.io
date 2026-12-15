@@ -16,5 +16,6 @@ If you have the initial texts and logos and want to switch to a new years editio
 - [ ] create _includes\archive20XY and copy html files
 - [ ] copy the directories files, images, slides to previous/20XX
 - [ ] copy the following files from the root directory to previous/20XX: _config-yml and all html files 
+- [ ] update all paths in previous nav.html: /archive/20XX
 - [ ] delete the year-specific content from the files in root directory (particularly all html files (including previous_editions.html where a new list items needs to be added), from _data organizers,pc and speakers, from include footer, images)
 - [ ] fill it with the new content
